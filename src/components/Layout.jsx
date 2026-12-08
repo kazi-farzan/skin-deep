@@ -28,8 +28,8 @@ export default function Layout() {
           {STYLES.length} styles. One interface. <em>Pure CSS.</em>
         </p>
         <p className="mono">
-          Designed &amp; built by Your Name · React + Vite ·{' '}
-          <a href="https://github.com/your-handle/stylebook">Source on GitHub</a>
+          Designed &amp; built by Farzan Kazi · React + Vite ·{' '}
+          <a href="https://github.com/kazi-farzan/skin-deep/">Source on GitHub</a>
         </p>
       </footer>
     </div>
