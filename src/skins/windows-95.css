@@ -1,0 +1,69 @@
+/* Windows 95: one light source, top-left.
+   Raised = white/light-gray top-left, black/dark-gray bottom-right. Sunken = the reverse. */
+.skin-windows-95 {
+  --bg: #008080;
+  --surface: #c0c0c0;
+  --text: #000000;
+  --muted: #000000;
+  --accent: #000080;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 0;
+  --shadow: inset -1px -1px #0a0a0a, inset 1px 1px #dfdfdf, inset -2px -2px #808080, inset 2px 2px #ffffff;
+  --btn-radius: 0;
+  --btn-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #ffffff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+  --track: #ffffff;
+  --font-display: Tahoma, "MS Sans Serif", "Segoe UI", sans-serif;
+  --font-body: Tahoma, "MS Sans Serif", "Segoe UI", sans-serif;
+  font-size: 13px;
+}
+.skin-windows-95 .d-nav { color: #ffffff; font-size: 13px; }
+.skin-windows-95 .d-logo { color: #ffffff; font-size: 16px; }
+.skin-windows-95 .d-nav a:hover { color: #ffff00; }
+.skin-windows-95 .d-card { padding: 38px 16px 16px; }
+.skin-windows-95 .d-card::before {
+  content: "Focus.exe"; position: absolute; top: 3px; left: 3px; right: 3px; height: 22px;
+  padding: 3px 6px; font-weight: 700; font-size: 12px; color: #ffffff;
+  background: linear-gradient(90deg, #000080, #1084d0);
+}
+.skin-windows-95 .d-card--b::before { content: "Subscribe"; }
+.skin-windows-95 .d-card--c::before { content: "Revenue.xls"; }
+.skin-windows-95 .d-card--d::before { content: "Upgrade Wizard"; }
+.skin-windows-95 .d-card::after {
+  content: "×"; position: absolute; top: 6px; right: 6px; width: 18px; height: 16px;
+  font-size: 14px; line-height: 14px; text-align: center; font-weight: 700; color: #000000;
+  background: #c0c0c0; box-shadow: var(--btn-shadow);
+}
+.skin-windows-95 .d-title { font-size: 15px; }
+.skin-windows-95 .d-text { font-size: 13px; }
+.skin-windows-95 .d-label { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 13px; }
+.skin-windows-95 .d-big { font-size: 30px; color: #000080; }
+.skin-windows-95 .d-avatar { border-radius: 0; background: #000080; color: #ffffff; }
+.skin-windows-95 .d-btn { background: #c0c0c0; color: #000000; font-weight: 400; font-size: 13px; padding: 6px 18px; }
+.skin-windows-95 .d-btn:not(.d-btn--ghost) { outline: 1px solid #000000; }
+.skin-windows-95 .d-btn:hover { filter: none; }
+.skin-windows-95 .d-btn:active {
+  transform: none;
+  box-shadow: inset -1px -1px #ffffff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf, inset 2px 2px #808080;
+}
+.skin-windows-95 .d-btn--ghost { border: none; box-shadow: var(--btn-shadow); }
+.skin-windows-95 .d-input {
+  background: #ffffff; border: none; padding: 6px 8px;
+  box-shadow: inset -1px -1px #ffffff, inset 1px 1px #808080, inset -2px -2px #dfdfdf, inset 2px 2px #0a0a0a;
+}
+.skin-windows-95 .d-input:focus-visible { outline: 1px dotted #000000; outline-offset: -4px; }
+.skin-windows-95 .d-progress {
+  height: 22px; padding: 4px; border-radius: 0; background: #ffffff;
+  box-shadow: inset -1px -1px #ffffff, inset 1px 1px #808080, inset -2px -2px #dfdfdf, inset 2px 2px #0a0a0a;
+}
+.skin-windows-95 .d-progress > span { border-radius: 0; background: repeating-linear-gradient(90deg, #000080 0 10px, transparent 10px 12px); }
+.skin-windows-95 .d-switch {
+  width: 16px; height: 16px; border-radius: 0; background: #ffffff;
+  box-shadow: inset -1px -1px #ffffff, inset 1px 1px #808080, inset -2px -2px #dfdfdf, inset 2px 2px #0a0a0a;
+}
+.skin-windows-95 .d-switch::after { top: 0; left: 0; width: 16px; height: 16px; background: transparent; box-shadow: none; border-radius: 0; }
+.skin-windows-95 .d-toggle input:checked + .d-switch { background: #ffffff; }
+.skin-windows-95 .d-toggle input:checked + .d-switch::after {
+  content: "✓"; transform: none; font-size: 13px; line-height: 16px; text-align: center; font-weight: 700; color: #000000;
+}
+.skin-windows-95 .d-badge { border-radius: 0; background: #c0c0c0; font-weight: 400; box-shadow: var(--btn-shadow); }

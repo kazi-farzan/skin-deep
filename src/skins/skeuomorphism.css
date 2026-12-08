@@ -1,0 +1,72 @@
+/* Skeuomorphism: wood desk, linen cards, glossy pressable buttons. */
+.skin-skeuomorphism {
+  --bg: #5a4130;
+  --surface: #f4efe4;
+  --text: #3b2f25;
+  --muted: #7a6a58;
+  --accent: #4f8f3a;
+  --accent-text: #ffffff;
+  --border: 1px solid #c9bfa9;
+  --radius: 10px;
+  --shadow: inset 0 1px 0 #ffffff, 0 6px 14px rgba(0, 0, 0, 0.45);
+  --btn-radius: 8px;
+  --track: #e8e1d0;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.08), transparent 60%),
+    repeating-linear-gradient(92deg, #5a4130 0 3px, #523b2b 3px 7px, #5e4433 7px 9px);
+}
+.skin-skeuomorphism .d-nav { color: #e6d8c3; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.6); }
+.skin-skeuomorphism .d-logo { color: #f4efe4; font-style: italic; }
+.skin-skeuomorphism .d-card { background: linear-gradient(#fbf8f1, #efe8d8); }
+.skin-skeuomorphism .d-card--a::after {
+  content: ""; position: absolute; inset: 7px; border-radius: 6px;
+  border: 2px dashed rgba(122, 106, 88, 0.35); pointer-events: none;
+}
+.skin-skeuomorphism .d-title { text-shadow: 0 1px 0 #ffffff; }
+.skin-skeuomorphism .d-avatar {
+  background: radial-gradient(circle at 35% 30%, #9ad27c, #3f7e2b);
+  border: 2px solid #ffffff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.4);
+}
+.skin-skeuomorphism .d-btn {
+  background: linear-gradient(#7cc35d, #3f7e2b);
+  border: 1px solid #2f5f20;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 2px 3px rgba(0, 0, 0, 0.35);
+}
+.skin-skeuomorphism .d-btn:active {
+  background: linear-gradient(#3f7e2b, #5ea144);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+.skin-skeuomorphism .d-btn--ghost {
+  background: linear-gradient(#ffffff, #ddd6c6);
+  color: #3b2f25; border: 1px solid #a89c84; text-shadow: 0 1px 0 #ffffff;
+}
+.skin-skeuomorphism .d-input {
+  background: #ffffff; border: 1px solid #a89c84;
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.25);
+}
+.skin-skeuomorphism .d-progress {
+  height: 14px; border: 1px solid #a89c84;
+  background: linear-gradient(#cfc6b2, #e8e1d0);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+.skin-skeuomorphism .d-progress > span {
+  background: linear-gradient(#c4f0a8 0%, #7cc35d 50%, #4f8f3a 51%, #6db352 100%);
+}
+.skin-skeuomorphism .d-switch {
+  background: linear-gradient(#bbbbbb, #dddddd);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.skin-skeuomorphism .d-switch::after { background: linear-gradient(#ffffff, #d8d8d8); }
+.skin-skeuomorphism .d-toggle input:checked + .d-switch {
+  background: linear-gradient(#2c7be5, #5aa0ff);
+}
+.skin-skeuomorphism .d-badge {
+  color: #ffffff; background: linear-gradient(#ee5555, #b11111);
+  border: 1px solid #800000; text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+.skin-skeuomorphism .d-big { font-family: Georgia, serif; text-shadow: 0 1px 0 #ffffff; }

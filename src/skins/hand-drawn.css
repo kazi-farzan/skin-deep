@@ -1,0 +1,48 @@
+/* Hand-drawn / Sketch: wobbly borders via uneven radii,
+   marker type, highlighter and hatching. */
+.skin-hand-drawn {
+  --bg: #fdfbf7;
+  --surface: #ffffff;
+  --text: #2b2b2b;
+  --muted: #4f4f4f;
+  --accent: #fff176;
+  --accent-text: #2b2b2b;
+  --border: 2px solid #2b2b2b;
+  --radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  --shadow: 3px 4px 0 rgba(43, 43, 43, 0.18);
+  --btn-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  --track: #ffffff;
+  --font-display: "Caveat", cursive;
+  --font-body: "Patrick Hand", "Comic Sans MS", cursive;
+  font-size: 16px;
+  background-color: #fdfbf7;
+  background-image: linear-gradient(#e3ecfb 1px, transparent 1px);
+  background-size: 100% 28px;
+}
+.skin-hand-drawn .d-logo { font-size: 30px; }
+.skin-hand-drawn .d-nav { font-size: 17px; color: #2b2b2b; }
+.skin-hand-drawn .d-nav a { text-decoration: underline wavy rgba(43, 43, 43, 0.3); text-underline-offset: 4px; }
+.skin-hand-drawn .d-card--a { transform: rotate(-0.6deg); }
+.skin-hand-drawn .d-card--b { transform: rotate(0.5deg); }
+.skin-hand-drawn .d-card--d { transform: rotate(-0.3deg); }
+.skin-hand-drawn .d-title { font-size: 30px; font-weight: 700; line-height: 1; }
+.skin-hand-drawn .d-text { font-size: 16px; }
+.skin-hand-drawn .d-label { font-size: 15px; letter-spacing: 0; text-transform: none; font-weight: 400; color: #2b2b2b; }
+.skin-hand-drawn .d-big {
+  font-size: 52px; align-self: flex-start; padding: 0 6px;
+  background: linear-gradient(transparent 55%, #fff176 55%, #fff176 90%, transparent 90%);
+}
+.skin-hand-drawn .d-avatar { border: 2px solid #2b2b2b; border-radius: 50% 45% 55% 48%; background: #ffd1dc; color: #2b2b2b; font-size: 22px; }
+.skin-hand-drawn .d-btn { font-size: 16px; font-weight: 400; border: 2px solid #2b2b2b; box-shadow: 2px 3px 0 #2b2b2b; }
+.skin-hand-drawn .d-btn:hover { filter: none; transform: rotate(-1.5deg); }
+.skin-hand-drawn .d-btn:active { transform: translate(2px, 3px); box-shadow: none; }
+.skin-hand-drawn .d-btn--ghost { background: #ffffff; }
+.skin-hand-drawn .d-input { font-size: 16px; border: 2px solid #2b2b2b; }
+.skin-hand-drawn .d-input:focus-visible { outline: 2px dashed #2b2b2b; }
+.skin-hand-drawn .d-progress { height: 16px; border: 2px solid #2b2b2b; border-radius: var(--btn-radius); }
+.skin-hand-drawn .d-progress > span { background: repeating-linear-gradient(-45deg, #2b2b2b 0 2px, transparent 2px 6px); }
+.skin-hand-drawn .d-switch { border: 2px solid #2b2b2b; border-radius: 20px 14px 18px 12px; }
+.skin-hand-drawn .d-switch::after { top: 1px; left: 1px; border: 2px solid #2b2b2b; box-shadow: none; }
+.skin-hand-drawn .d-toggle input:checked + .d-switch { background: #b9f6ca; }
+.skin-hand-drawn .d-badge { background: transparent; border: 2px dashed #2b2b2b; border-radius: 12px 18px 10px 16px; font-weight: 400; font-size: 14px; }
+.skin-hand-drawn .d-badge:nth-child(3) { background: #ffd1dc; border-style: solid; }

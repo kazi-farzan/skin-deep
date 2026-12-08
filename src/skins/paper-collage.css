@@ -1,0 +1,66 @@
+/* Paper / Collage: kraft paper, masking tape, pins, torn edges, typewriter. */
+.skin-paper-collage {
+  --bg: #d9c7a4;
+  --surface: #fbf7ee;
+  --text: #2a2420;
+  --muted: #5e5248;
+  --accent: #c8553d;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 2px;
+  --shadow: 0 1px 1px rgba(0, 0, 0, 0.15), 0 10px 18px -8px rgba(60, 40, 20, 0.45);
+  --btn-radius: 2px;
+  --track: #e5dccb;
+  --font-display: "Special Elite", "Courier New", monospace;
+  --font-body: Georgia, "Times New Roman", serif;
+  background-color: #d9c7a4;
+  background-image:
+    radial-gradient(rgba(90, 60, 30, 0.12) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px);
+  background-size: 7px 7px, 11px 11px;
+  background-position: 0 0, 3px 5px;
+}
+.skin-paper-collage .d-nav { color: #2a2420; font-family: "Special Elite", monospace; }
+.skin-paper-collage .d-logo {
+  background: #2a2420; color: #fbf7ee; padding: 4px 12px; font-weight: 400; transform: rotate(-2deg);
+}
+.skin-paper-collage .d-card { overflow: visible; }
+.skin-paper-collage .d-card--a { transform: rotate(-1.2deg); }
+.skin-paper-collage .d-card--a::before {
+  content: ""; position: absolute; top: -12px; left: 42%; width: 90px; height: 24px;
+  background: rgba(255, 236, 160, 0.75); transform: rotate(-4deg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+.skin-paper-collage .d-card--b { transform: rotate(0.9deg); background: #ffffff; }
+.skin-paper-collage .d-card--b::before {
+  content: ""; position: absolute; top: -6px; left: 50%; width: 14px; height: 14px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff8a7a, #b42318); box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.35);
+}
+.skin-paper-collage .d-card--c {
+  background: #f3d9b1;
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 94% 100%, 86% 94%, 76% 100%, 64% 95%, 52% 100%, 40% 94%, 28% 100%, 16% 95%, 6% 100%, 0 94%);
+}
+.skin-paper-collage .d-card--d { background: #2a2420; color: #fbf7ee; transform: rotate(0.4deg); }
+.skin-paper-collage .d-card--d .d-text { color: #d8cdbd; }
+.skin-paper-collage .d-title {
+  align-self: flex-start; font-weight: 400; font-size: 18px; padding: 2px 8px;
+  background: #ffffff; color: #2a2420; box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+}
+.skin-paper-collage .d-card--b .d-title { background: #8fb8a8; }
+.skin-paper-collage .d-big { font-family: "Special Elite", monospace; font-weight: 400; }
+.skin-paper-collage .d-label { font-family: "Special Elite", monospace; font-weight: 400; letter-spacing: 0.1em; }
+.skin-paper-collage .d-avatar { border-radius: 2px; background: #8fb8a8; color: #2a2420; font-weight: 400; transform: rotate(3deg); }
+.skin-paper-collage .d-btn { font-family: "Special Elite", monospace; font-weight: 400; transform: rotate(-1deg); box-shadow: 1px 2px 0 rgba(0, 0, 0, 0.3); }
+.skin-paper-collage .d-btn:hover { filter: none; transform: rotate(0deg); }
+.skin-paper-collage .d-btn--ghost { background: #ffffff; color: #2a2420; border: 1px solid #2a2420; transform: rotate(1deg); }
+.skin-paper-collage .d-input { background: #fbf7ee; border: none; border-bottom: 1px dashed #2a2420; border-radius: 0; }
+.skin-paper-collage .d-progress { border-radius: 0; height: 12px; }
+.skin-paper-collage .d-progress > span { border-radius: 0; background: #c8553d; }
+.skin-paper-collage .d-switch,
+.skin-paper-collage .d-switch::after { border-radius: 2px; }
+.skin-paper-collage .d-badge {
+  border-radius: 0; padding: 4px 14px; background: #8fb8a8; color: #2a2420; font-weight: 400;
+  clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%, 8% 50%);
+}
+.skin-paper-collage .d-badge:nth-child(2) { background: #f3d9b1; }
+.skin-paper-collage .d-badge:nth-child(3) { background: #c8553d; color: #ffffff; }

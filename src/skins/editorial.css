@@ -1,0 +1,48 @@
+/* Editorial / Magazine: serif headlines, kickers, column rules. */
+.skin-editorial {
+  --bg: #fbfaf7;
+  --surface: #fbfaf7;
+  --text: #1a1a1a;
+  --muted: #444444;
+  --accent: #1a1a1a;
+  --accent-text: #fbfaf7;
+  --border: none;
+  --radius: 0;
+  --shadow: none;
+  --btn-radius: 0;
+  --track: #e7e3da;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: Georgia, "Times New Roman", serif;
+}
+.skin-editorial .d-nav {
+  padding-bottom: 12px; border-bottom: 4px double #1a1a1a;
+  font-family: "Inter", sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.skin-editorial .d-logo { font-size: 32px; font-style: italic; font-weight: 800; letter-spacing: -0.03em; text-transform: none; }
+.skin-editorial .d-grid { gap: 0 28px; }
+.skin-editorial .d-card { padding: 16px 0 20px; border-top: 1px solid #1a1a1a; }
+.skin-editorial .d-card--b { padding-left: 24px; border-left: 1px solid #1a1a1a; }
+.skin-editorial .d-card--d { border-top: 3px solid #1a1a1a; }
+.skin-editorial .d-title { font-size: 26px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+.skin-editorial .d-card--a .d-title { font-size: 32px; }
+.skin-editorial .d-card--d .d-title { font-style: italic; font-weight: 500; }
+.skin-editorial .d-text { font-size: 15px; color: #333333; }
+.skin-editorial .d-label { font-family: "Inter", sans-serif; font-size: 10px; letter-spacing: 0.16em; color: #b3261e; }
+.skin-editorial .d-big { font-size: 60px; font-style: italic; font-weight: 400; letter-spacing: -0.04em; }
+.skin-editorial .d-avatar { font-style: italic; font-weight: 400; font-size: 20px; }
+.skin-editorial .d-btn {
+  font-family: "Inter", sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; padding: 12px 18px;
+}
+.skin-editorial .d-btn:hover { filter: none; background: #b3261e; }
+.skin-editorial .d-btn--ghost { border: 1px solid #1a1a1a; }
+.skin-editorial .d-btn--ghost:hover { background: transparent; color: #b3261e; border-color: #b3261e; }
+.skin-editorial .d-input { padding-left: 0; background: transparent; border: none; border-bottom: 1px solid #1a1a1a; font-style: italic; }
+.skin-editorial .d-progress { height: 2px; border-radius: 0; }
+.skin-editorial .d-progress > span { border-radius: 0; background: #b3261e; }
+.skin-editorial .d-switch,
+.skin-editorial .d-switch::after { border-radius: 0; box-shadow: none; }
+.skin-editorial .d-badge {
+  padding: 3px 8px; border-radius: 0; background: transparent; border: 1px solid #1a1a1a;
+  font-family: "Inter", sans-serif; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+}

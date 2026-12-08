@@ -1,0 +1,46 @@
+/* Aurora / Mesh Gradient: dark canvas, drifting light, hairline UI. */
+.skin-aurora {
+  --bg: #05060f;
+  --surface: rgba(255, 255, 255, 0.04);
+  --text: #f2f3ff;
+  --muted: #a9adcc;
+  --accent: #8b7bff;
+  --accent-text: #ffffff;
+  --border: 1px solid rgba(255, 255, 255, 0.1);
+  --radius: 18px;
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  --btn-radius: 12px;
+  --track: rgba(255, 255, 255, 0.08);
+  --input-bg: rgba(255, 255, 255, 0.04);
+  --font-display: "Inter Tight", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+.skin-aurora .d-deco { display: block; }
+.skin-aurora .d-deco i { border-radius: 50%; filter: blur(70px); opacity: 0.75; animation: aurora-drift 14s ease-in-out infinite alternate; }
+.skin-aurora .d-deco i:nth-child(1) { width: 380px; height: 260px; top: -100px; left: 10%; background: #7f5af0; }
+.skin-aurora .d-deco i:nth-child(2) { width: 320px; height: 220px; top: 10%; right: -60px; background: #00d4ff; animation-delay: -5s; }
+.skin-aurora .d-deco i:nth-child(3) { width: 300px; height: 200px; bottom: -120px; left: 35%; background: #2cb67d; animation-delay: -9s; }
+@keyframes aurora-drift {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(60px, 30px) scale(1.15); }
+}
+.skin-aurora .d-logo { font-weight: 800; letter-spacing: -0.03em; }
+.skin-aurora .d-card { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.skin-aurora .d-title { font-weight: 700; letter-spacing: -0.02em; }
+.skin-aurora .d-big {
+  background: linear-gradient(90deg, #ffffff, #a8b4ff);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.skin-aurora .d-avatar { background: linear-gradient(135deg, #7f5af0, #00d4ff); }
+.skin-aurora .d-btn {
+  background: linear-gradient(135deg, #7f5af0, #00a3ff);
+  box-shadow: 0 8px 24px rgba(127, 90, 240, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+.skin-aurora .d-btn--ghost { background: rgba(255, 255, 255, 0.04); color: #f2f3ff; }
+.skin-aurora .d-progress { height: 6px; }
+.skin-aurora .d-progress > span { background: linear-gradient(90deg, #7f5af0, #2cb67d); box-shadow: 0 0 12px #7f5af0; }
+.skin-aurora .d-badge { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); color: #cfd3ff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .skin-aurora .d-deco i { animation: none; }
+}

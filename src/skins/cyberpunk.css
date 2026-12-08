@@ -1,0 +1,66 @@
+/* Cyberpunk / HUD: clipped corners, neon, glitch offsets. */
+.skin-cyberpunk {
+  --bg: #0b0b12;
+  --surface: #12121c;
+  --text: #e8f7ff;
+  --muted: #9fb3c8;
+  --accent: #fcee0a;
+  --accent-text: #0b0b12;
+  --border: 1px solid #00f0ff;
+  --radius: 0;
+  --shadow: none;
+  --btn-radius: 0;
+  --track: #1e1e2e;
+  --input-bg: #0b0b12;
+  --font-display: "Orbitron", sans-serif;
+  --font-body: "Rajdhani", "Inter", sans-serif;
+  font-size: 16px;
+  background-color: #0b0b12;
+  background-image:
+    linear-gradient(rgba(0, 240, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.skin-cyberpunk .d-deco { display: block; }
+.skin-cyberpunk .d-deco i:nth-child(1) { top: 46%; left: 0; width: 38%; height: 2px; background: #ff2a6d; box-shadow: 0 0 10px #ff2a6d; }
+.skin-cyberpunk .d-deco i:nth-child(2) { top: 82%; right: 0; width: 30%; height: 2px; background: #00f0ff; box-shadow: 0 0 10px #00f0ff; }
+.skin-cyberpunk .d-logo { color: #fcee0a; font-weight: 900; letter-spacing: 0.08em; }
+.skin-cyberpunk .d-logo::after { content: "_2077"; font-size: 11px; color: #ff2a6d; margin-left: 4px; }
+.skin-cyberpunk .d-nav { text-transform: uppercase; letter-spacing: 0.12em; font-size: 13px; font-weight: 600; }
+.skin-cyberpunk .d-card {
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px));
+}
+.skin-cyberpunk .d-card--d { background: #fcee0a; color: #0b0b12; border: none; }
+.skin-cyberpunk .d-card--d .d-text { color: #2b2b00; }
+.skin-cyberpunk .d-card--d .d-title { color: #0b0b12; text-shadow: none; }
+.skin-cyberpunk .d-card--d .d-btn { background: #0b0b12; color: #fcee0a; }
+.skin-cyberpunk .d-title {
+  font-size: 17px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  text-shadow: 2px 0 #ff2a6d, -2px 0 #00f0ff;
+}
+.skin-cyberpunk .d-text { font-size: 16px; font-weight: 500; }
+.skin-cyberpunk .d-label { color: #ff2a6d; letter-spacing: 0.2em; }
+.skin-cyberpunk .d-label::before { content: "// "; }
+.skin-cyberpunk .d-big { color: #fcee0a; letter-spacing: 0.04em; }
+.skin-cyberpunk .d-avatar {
+  border-radius: 0; background: #ff2a6d; color: #ffffff;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+}
+.skin-cyberpunk .d-btn {
+  font-family: "Orbitron", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 11px 20px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+.skin-cyberpunk .d-btn:hover { filter: none; background: #00f0ff; }
+.skin-cyberpunk .d-btn--ghost { color: #00f0ff; border: 1px solid #00f0ff; }
+.skin-cyberpunk .d-btn--ghost:hover { background: rgba(0, 240, 255, 0.12); }
+.skin-cyberpunk .d-input:focus-visible { outline: none; box-shadow: 0 0 0 1px #00f0ff, 0 0 12px rgba(0, 240, 255, 0.5); }
+.skin-cyberpunk .d-progress { height: 8px; border-radius: 0; }
+.skin-cyberpunk .d-progress > span { border-radius: 0; background: linear-gradient(90deg, #ff2a6d, #fcee0a); }
+.skin-cyberpunk .d-switch,
+.skin-cyberpunk .d-switch::after { border-radius: 0; box-shadow: none; }
+.skin-cyberpunk .d-toggle input:checked + .d-switch { background: #ff2a6d; }
+.skin-cyberpunk .d-badge {
+  border-radius: 0; background: transparent; border: 1px solid #ff2a6d; color: #ff2a6d;
+  font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+}

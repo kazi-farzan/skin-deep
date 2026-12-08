@@ -1,0 +1,55 @@
+/* Art Deco: black and gold, sunbursts, double frames, tall thin type. */
+.skin-art-deco {
+  --bg: #0e0e0e;
+  --surface: #161513;
+  --text: #f3e7c9;
+  --muted: #cbbd96;
+  --accent: #d4af37;
+  --accent-text: #0e0e0e;
+  --border: 1px solid #d4af37;
+  --radius: 0;
+  --shadow: 0 0 0 4px #161513, 0 0 0 5px #8a7023;
+  --btn-radius: 0;
+  --track: #2a271f;
+  --font-display: "Poiret One", "Didot", serif;
+  --font-body: "Lato", sans-serif;
+  background-color: #0e0e0e;
+  background-image: repeating-conic-gradient(from 0deg at 50% 120%, #171613 0deg 4deg, #0e0e0e 4deg 8deg);
+}
+.skin-art-deco .d-nav { color: #cbbd96; letter-spacing: 0.2em; text-transform: uppercase; font-size: 11px; }
+.skin-art-deco .d-logo { font-size: 22px; letter-spacing: 0.4em; text-transform: uppercase; color: #d4af37; font-weight: 400; }
+.skin-art-deco .d-logo::before { content: "◆ "; font-size: 12px; }
+.skin-art-deco .d-grid { gap: 26px; padding: 5px; }
+.skin-art-deco .d-card { padding: 24px; text-align: center; align-items: center; }
+.skin-art-deco .d-card::after {
+  content: ""; position: absolute; inset: 7px; pointer-events: none;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+.skin-art-deco .d-card.d-card--d { text-align: left; }
+.skin-art-deco .d-head { flex-direction: column; }
+.skin-art-deco .d-title {
+  font-weight: 400; font-size: 21px; letter-spacing: 0.16em; text-transform: uppercase; color: #d4af37;
+}
+.skin-art-deco .d-label { letter-spacing: 0.3em; color: #cbbd96; }
+.skin-art-deco .d-big { font-weight: 400; font-size: 48px; color: #d4af37; letter-spacing: 0.05em; }
+.skin-art-deco .d-avatar {
+  border-radius: 0; background: transparent; color: #d4af37; font-weight: 400;
+  border: 1px solid #d4af37; box-shadow: 0 0 0 3px #161513, 0 0 0 4px #d4af37;
+}
+.skin-art-deco .d-row { justify-content: center; }
+.skin-art-deco .d-progress { width: 100%; height: 6px; border-radius: 0; background: transparent; border: 1px solid #8a7023; }
+.skin-art-deco .d-progress > span { border-radius: 0; background: repeating-linear-gradient(90deg, #d4af37 0 6px, #8a7023 6px 8px); }
+.skin-art-deco .d-btn {
+  background: linear-gradient(180deg, #f1d77a, #d4af37 50%, #a88624);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; padding: 12px 20px;
+}
+.skin-art-deco .d-btn--ghost { background: transparent; color: #d4af37; border: 1px solid #d4af37; }
+.skin-art-deco .d-input { text-align: center; background: transparent; border: none; border-bottom: 1px solid #d4af37; }
+.skin-art-deco .d-switch { border-radius: 0; background: transparent; border: 1px solid #d4af37; }
+.skin-art-deco .d-switch::after { border-radius: 0; top: 2px; left: 2px; background: #8a7023; box-shadow: none; }
+.skin-art-deco .d-toggle input:checked + .d-switch { background: #3a3220; }
+.skin-art-deco .d-toggle input:checked + .d-switch::after { background: #d4af37; }
+.skin-art-deco .d-badge {
+  border-radius: 0; background: transparent; border: 1px solid #d4af37; color: #d4af37;
+  font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+}

@@ -1,0 +1,48 @@
+/* Glassmorphism: frosted translucent panels over vivid color. */
+.skin-glassmorphism {
+  --bg: #1b1240;
+  --surface: rgba(255, 255, 255, 0.12);
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.75);
+  --accent: #ffffff;
+  --accent-text: #2a1a5e;
+  --border: 1px solid rgba(255, 255, 255, 0.3);
+  --radius: 22px;
+  --shadow: 0 8px 32px rgba(10, 0, 40, 0.35);
+  --btn-radius: 14px;
+  --track: rgba(255, 255, 255, 0.2);
+  --input-bg: rgba(255, 255, 255, 0.1);
+  --font-display: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+.skin-glassmorphism .d-deco { display: block; }
+.skin-glassmorphism .d-deco i { border-radius: 50%; }
+.skin-glassmorphism .d-deco i:nth-child(1) {
+  width: 300px; height: 300px; top: -80px; left: -60px;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+}
+.skin-glassmorphism .d-deco i:nth-child(2) {
+  width: 340px; height: 340px; right: -90px; bottom: -120px;
+  background: linear-gradient(135deg, #42e695, #3bb2b8);
+}
+.skin-glassmorphism .d-deco i:nth-child(3) {
+  width: 160px; height: 160px; top: 38%; left: 46%;
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+.skin-glassmorphism .d-card {
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+}
+.skin-glassmorphism .d-title { font-weight: 600; }
+.skin-glassmorphism .d-avatar { background: rgba(255, 255, 255, 0.25); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.5); }
+.skin-glassmorphism .d-btn { box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); }
+.skin-glassmorphism .d-btn--ghost { color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+.skin-glassmorphism .d-input:focus-visible { outline-color: #ffffff; }
+.skin-glassmorphism .d-progress > span { background: linear-gradient(90deg, #ffffff, #ffd6f5); }
+.skin-glassmorphism .d-toggle input:checked + .d-switch { background: rgba(255, 255, 255, 0.9); }
+.skin-glassmorphism .d-toggle input:checked + .d-switch::after { background: #7873f5; }
+.skin-glassmorphism .d-badge { background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.3); color: #ffffff; }
+
+@media (prefers-reduced-transparency: reduce) {
+  .skin-glassmorphism .d-card { background: #2c2163; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

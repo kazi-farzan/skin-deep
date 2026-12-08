@@ -1,0 +1,38 @@
+/* Swiss / International Typographic Style
+   Grid, scale and one red. No radius, no shadow. */
+.skin-swiss {
+  --bg: #f2f2f2;
+  --surface: transparent;
+  --text: #111111;
+  --muted: #111111;
+  --accent: #e30613;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 0;
+  --shadow: none;
+  --btn-radius: 0;
+  --track: #d6d6d6;
+  --font-display: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+}
+.skin-swiss .d-logo { font-size: 26px; font-weight: 800; letter-spacing: -0.05em; }
+.skin-swiss .d-nav { font-weight: 500; }
+.skin-swiss .d-grid { gap: 0; border-top: 6px solid #111111; }
+.skin-swiss .d-card { padding: 20px 24px 24px 0; }
+.skin-swiss .d-card--b { padding-left: 24px; border-left: 1px solid #111111; }
+.skin-swiss .d-card--c { border-top: 1px solid #111111; }
+.skin-swiss .d-card--d { border-top: 1px solid #111111; padding-right: 0; }
+.skin-swiss .d-title { font-size: 30px; font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; }
+.skin-swiss .d-big { font-size: 72px; font-weight: 800; letter-spacing: -0.06em; color: #e30613; }
+.skin-swiss .d-label { text-transform: none; letter-spacing: 0; font-weight: 700; font-size: 13px; }
+.skin-swiss .d-avatar { border-radius: 0; background: #111111; color: #ffffff; }
+.skin-swiss .d-btn { font-weight: 700; }
+.skin-swiss .d-btn--ghost { border: 2px solid #111111; color: #111111; }
+.skin-swiss .d-input {
+  padding-left: 0; background: transparent;
+  border: none; border-bottom: 2px solid #111111; border-radius: 0;
+}
+.skin-swiss .d-progress { height: 6px; border-radius: 0; }
+.skin-swiss .d-switch,
+.skin-swiss .d-switch::after { border-radius: 0; box-shadow: none; }
+.skin-swiss .d-badge { border-radius: 0; background: #111111; color: #ffffff; }

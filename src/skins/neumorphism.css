@@ -1,0 +1,34 @@
+/* Neumorphism: soft extruded plastic, one surface color, two shadows. */
+.skin-neumorphism {
+  --bg: #e4e9f0;
+  --surface: #e4e9f0;
+  --text: #3d4a5c;
+  --muted: #6b778a;
+  --accent: #5b7cfa;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 24px;
+  --shadow: 9px 9px 18px #c2c6cc, -9px -9px 18px #ffffff;
+  --btn-radius: 16px;
+  --btn-shadow: 6px 6px 12px #c2c6cc, -6px -6px 12px #ffffff;
+  --track: #e4e9f0;
+  --input-bg: #e4e9f0;
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+.skin-neumorphism .d-title { font-weight: 800; }
+.skin-neumorphism .d-avatar { background: #e4e9f0; color: #5b7cfa; box-shadow: var(--btn-shadow); }
+.skin-neumorphism .d-btn { background: #e4e9f0; color: #5b7cfa; font-weight: 800; }
+.skin-neumorphism .d-btn:hover { filter: none; color: #3a5ae8; }
+.skin-neumorphism .d-btn:active {
+  transform: none;
+  box-shadow: inset 4px 4px 8px #c2c6cc, inset -4px -4px 8px #ffffff;
+}
+.skin-neumorphism .d-btn--ghost { color: #6b778a; border: none; box-shadow: var(--btn-shadow); }
+.skin-neumorphism .d-input { border: none; box-shadow: inset 4px 4px 8px #c2c6cc, inset -4px -4px 8px #ffffff; }
+.skin-neumorphism .d-progress,
+.skin-neumorphism .d-switch { box-shadow: inset 3px 3px 6px #c2c6cc, inset -3px -3px 6px #ffffff; }
+.skin-neumorphism .d-progress { height: 14px; padding: 3px; }
+.skin-neumorphism .d-progress > span { background: linear-gradient(90deg, #8fa7ff, #5b7cfa); }
+.skin-neumorphism .d-switch::after { background: #e4e9f0; box-shadow: 2px 2px 4px #b8bcc2, -1px -1px 3px #ffffff; }
+.skin-neumorphism .d-badge { background: #e4e9f0; color: #3d4a5c; box-shadow: 3px 3px 6px #c2c6cc, -3px -3px 6px #ffffff; }

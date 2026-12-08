@@ -1,0 +1,42 @@
+/* Claymorphism: puffy, inflated, toy-like surfaces. */
+.skin-claymorphism {
+  --bg: #f3e8ff;
+  --surface: #ffffff;
+  --text: #3b2a5a;
+  --muted: #6f5d8f;
+  --accent: #ff7a9c;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 32px;
+  --shadow: 14px 14px 28px rgba(120, 80, 170, 0.25), inset -8px -8px 16px rgba(120, 80, 170, 0.12), inset 8px 8px 16px rgba(255, 255, 255, 0.9);
+  --btn-radius: 20px;
+  --btn-shadow: 6px 8px 16px rgba(255, 100, 140, 0.35), inset -4px -4px 8px rgba(0, 0, 0, 0.12), inset 4px 4px 8px rgba(255, 255, 255, 0.5);
+  --track: #efe3ff;
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+.skin-claymorphism .d-logo { font-weight: 900; color: #ff7a9c; }
+.skin-claymorphism .d-card--b { background: #dff7f0; }
+.skin-claymorphism .d-card--c { background: #fff4d9; }
+.skin-claymorphism .d-card--d { background: #e3edff; }
+.skin-claymorphism .d-title { font-weight: 900; }
+.skin-claymorphism .d-big { font-weight: 900; color: #e86a1f; }
+.skin-claymorphism .d-avatar {
+  width: 48px; height: 48px; background: #8fd3ff; color: #1f4f73; font-weight: 900;
+  box-shadow: 4px 6px 12px rgba(60, 140, 200, 0.35), inset -4px -4px 8px rgba(0, 0, 0, 0.12), inset 4px 4px 8px rgba(255, 255, 255, 0.6);
+}
+.skin-claymorphism .d-btn { font-weight: 800; padding: 12px 22px; }
+.skin-claymorphism .d-btn:hover { filter: none; transform: scale(1.04); }
+.skin-claymorphism .d-btn:active { transform: scale(0.97); }
+.skin-claymorphism .d-btn--ghost {
+  border: none; background: #ffffff; color: #3b2a5a;
+  box-shadow: 6px 8px 16px rgba(120, 80, 170, 0.2), inset -4px -4px 8px rgba(0, 0, 0, 0.06);
+}
+.skin-claymorphism .d-input { border: none; background: #ffffff; border-radius: 16px; box-shadow: inset 4px 4px 8px rgba(60, 140, 120, 0.18); }
+.skin-claymorphism .d-progress { height: 16px; box-shadow: inset 3px 3px 6px rgba(120, 80, 170, 0.18); }
+.skin-claymorphism .d-progress > span { background: #b18cff; box-shadow: inset -3px -3px 6px rgba(0, 0, 0, 0.15), inset 3px 3px 6px rgba(255, 255, 255, 0.5); }
+.skin-claymorphism .d-switch { width: 48px; height: 28px; background: #ffffff; box-shadow: inset 3px 3px 6px rgba(60, 140, 120, 0.2); }
+.skin-claymorphism .d-switch::after { width: 22px; height: 22px; background: #ffd36e; box-shadow: inset -2px -2px 4px rgba(0, 0, 0, 0.12); }
+.skin-claymorphism .d-toggle input:checked + .d-switch { background: #7be0b8; }
+.skin-claymorphism .d-toggle input:checked + .d-switch::after { transform: translateX(20px); }
+.skin-claymorphism .d-badge { background: #ffffff; padding: 6px 12px; box-shadow: 3px 4px 8px rgba(60, 140, 120, 0.2); }

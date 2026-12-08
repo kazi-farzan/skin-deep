@@ -1,0 +1,54 @@
+/* Terminal / CLI: phosphor green, monospace, scanlines, brackets. */
+.skin-terminal {
+  --bg: #0a0f0a;
+  --surface: #0a0f0a;
+  --text: #33ff66;
+  --muted: #22b24a;
+  --accent: #33ff66;
+  --accent-text: #0a0f0a;
+  --border: 1px solid #33ff66;
+  --radius: 0;
+  --shadow: 0 0 14px rgba(51, 255, 102, 0.15);
+  --btn-radius: 0;
+  --track: #103d1c;
+  --font-display: "JetBrains Mono", ui-monospace, monospace;
+  --font-body: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 14px;
+  text-shadow: 0 0 4px rgba(51, 255, 102, 0.55);
+}
+.skin-terminal .d-deco {
+  display: block; z-index: 2;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.28) 0 1px, transparent 1px 3px);
+}
+.skin-terminal .d-logo::before { content: "~/"; color: #22b24a; }
+.skin-terminal .d-logo::after { content: "_"; animation: term-blink 1s steps(1) infinite; }
+@keyframes term-blink { 50% { opacity: 0; } }
+.skin-terminal .d-nav a::before { content: "./"; color: #22b24a; }
+.skin-terminal .d-card::before {
+  content: "┌─ process"; position: absolute; top: -10px; left: 12px;
+  padding: 0 6px; font-size: 11px; background: #0a0f0a; color: #22b24a;
+}
+.skin-terminal .d-card--b::before { content: "┌─ subscribe"; }
+.skin-terminal .d-card--c::before { content: "┌─ stats"; }
+.skin-terminal .d-card--d::before { content: "┌─ upgrade"; }
+.skin-terminal .d-title { font-size: 16px; font-weight: 600; }
+.skin-terminal .d-title::before { content: "> "; color: #22b24a; }
+.skin-terminal .d-big { font-weight: 600; }
+.skin-terminal .d-label { letter-spacing: 0.04em; }
+.skin-terminal .d-label::before { content: "# "; }
+.skin-terminal .d-avatar { border-radius: 0; border: 1px solid #33ff66; background: transparent; color: #33ff66; }
+.skin-terminal .d-btn { text-shadow: none; font-weight: 600; }
+.skin-terminal .d-btn::before { content: "[ "; }
+.skin-terminal .d-btn::after { content: " ]"; }
+.skin-terminal .d-btn:hover { filter: none; background: #a6ffbe; }
+.skin-terminal .d-btn--ghost { color: #33ff66; border: 1px solid #33ff66; text-shadow: inherit; }
+.skin-terminal .d-btn--ghost:hover { background: #103d1c; }
+.skin-terminal .d-input { background: transparent; caret-color: #33ff66; }
+.skin-terminal .d-progress { height: 14px; border-radius: 0; background: transparent; border: 1px solid #22b24a; padding: 2px; }
+.skin-terminal .d-progress > span { border-radius: 0; background: repeating-linear-gradient(90deg, #33ff66 0 8px, transparent 8px 10px); }
+.skin-terminal .d-switch { border-radius: 0; border: 1px solid #33ff66; background: transparent; }
+.skin-terminal .d-switch::after { border-radius: 0; top: 2px; left: 2px; background: #22b24a; box-shadow: none; }
+.skin-terminal .d-toggle input:checked + .d-switch { background: #103d1c; }
+.skin-terminal .d-toggle input:checked + .d-switch::after { background: #33ff66; }
+.skin-terminal .d-badge { border-radius: 0; background: transparent; color: #33ff66; border: 1px dashed #33ff66; font-weight: 400; }
+.skin-terminal .d-badge::before { content: "--"; }

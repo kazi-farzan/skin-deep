@@ -1,0 +1,57 @@
+/* Isometric / 3D: stepped extrusion, three-tone lit cubes, chunky press-down buttons.
+   Each cube is one element: a hexagon clip-path filled with a conic-gradient. */
+.skin-isometric-3d {
+  --bg: #eef1ff;
+  --surface: #ffffff;
+  --text: #1e2050;
+  --muted: #55588a;
+  --accent: #5b5bf7;
+  --accent-text: #ffffff;
+  --border: none;
+  --radius: 14px;
+  --shadow: 2px 2px 0 #c5c9f2, 4px 4px 0 #c5c9f2, 6px 6px 0 #c5c9f2, 8px 8px 0 #c5c9f2, 18px 22px 30px rgba(40, 40, 120, 0.18);
+  --btn-radius: 12px;
+  --btn-shadow: 0 6px 0 #3a3ac4;
+  --track: #e1e4ff;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+.skin-isometric-3d .d-deco { display: block; }
+.skin-isometric-3d .d-deco i {
+  width: 80px; height: 92px;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: conic-gradient(from -60deg, #a5a8ff 0 120deg, #5b5bf7 120deg 240deg, #3a3ac4 240deg 360deg);
+}
+.skin-isometric-3d .d-deco i:nth-child(1) { width: 44px; height: 51px; top: 2px; left: 40%; }
+.skin-isometric-3d .d-deco i:nth-child(2) {
+  width: 30px; height: 35px; top: 20px; left: calc(40% + 50px);
+  background: conic-gradient(from -60deg, #ffd6a5 0 120deg, #ff9f43 120deg 240deg, #e07b1a 240deg 360deg);
+}
+.skin-isometric-3d .d-deco i:nth-child(3) {
+  width: 40px; height: 46px; bottom: 18px; left: 2%;
+  background: conic-gradient(from -60deg, #b8f2d8 0 120deg, #2ecc8f 120deg 240deg, #1f9e6c 240deg 360deg);
+}
+.skin-isometric-3d .d-grid { gap: 26px; margin-right: 8px; }
+.skin-isometric-3d .d-logo { font-weight: 700; }
+.skin-isometric-3d .d-title { font-weight: 700; letter-spacing: -0.02em; }
+.skin-isometric-3d .d-card--c {
+  background: #5b5bf7; color: #ffffff;
+  box-shadow: 2px 2px 0 #3a3ac4, 4px 4px 0 #3a3ac4, 6px 6px 0 #3a3ac4, 8px 8px 0 #3a3ac4, 18px 22px 30px rgba(40, 40, 120, 0.25);
+}
+.skin-isometric-3d .d-card--c .d-label,
+.skin-isometric-3d .d-card--c .d-text { color: #e0e1ff; }
+.skin-isometric-3d .d-avatar {
+  border-radius: 10px; background: #ff9f43; color: #ffffff;
+  box-shadow: 0 4px 0 #e07b1a;
+}
+.skin-isometric-3d .d-btn { font-weight: 700; margin-bottom: 6px; }
+.skin-isometric-3d .d-btn:hover { filter: none; transform: translateY(-2px); box-shadow: 0 8px 0 #3a3ac4; }
+.skin-isometric-3d .d-btn:active { transform: translateY(6px); box-shadow: 0 0 0 #3a3ac4; }
+.skin-isometric-3d .d-btn--ghost { background: #ffffff; color: #1e2050; border: 2px solid #c5c9f2; box-shadow: 0 6px 0 #c5c9f2; }
+.skin-isometric-3d .d-btn--ghost:hover { box-shadow: 0 8px 0 #c5c9f2; }
+.skin-isometric-3d .d-input { border: 2px solid #d8dbf5; box-shadow: inset 0 3px 0 #e1e4ff; }
+.skin-isometric-3d .d-progress { height: 14px; box-shadow: 0 3px 0 #c5c9f2; }
+.skin-isometric-3d .d-progress > span { background: linear-gradient(90deg, #8a8aff, #5b5bf7); box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.15); }
+.skin-isometric-3d .d-switch { box-shadow: 0 3px 0 #c5c9f2; }
+.skin-isometric-3d .d-switch::after { box-shadow: 0 2px 0 #c5c9f2; }
+.skin-isometric-3d .d-badge { background: #ffffff; border: 2px solid #c5c9f2; box-shadow: 0 3px 0 #c5c9f2; }

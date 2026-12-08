@@ -1,0 +1,39 @@
+/* Neubrutalism: thick outlines, unblurred offset shadows, loud pastels. */
+.skin-neubrutalism {
+  --bg: #fff4d6;
+  --surface: #ffffff;
+  --text: #000000;
+  --muted: #222222;
+  --accent: #ff5c8a;
+  --accent-text: #000000;
+  --border: 3px solid #000000;
+  --radius: 8px;
+  --shadow: 6px 6px 0 #000000;
+  --btn-radius: 8px;
+  --btn-shadow: 4px 4px 0 #000000;
+  --track: #ffffff;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+}
+.skin-neubrutalism .d-logo { background: #ffd23f; border: 3px solid #000000; padding: 2px 10px; box-shadow: 3px 3px 0 #000000; }
+.skin-neubrutalism .d-nav { color: #000000; font-weight: 500; }
+.skin-neubrutalism .d-card--b { background: #c4f37a; }
+.skin-neubrutalism .d-card--c { background: #a8d8ff; }
+.skin-neubrutalism .d-card--d { background: #ff5c8a; }
+.skin-neubrutalism .d-card--d .d-btn { background: #ffffff; }
+.skin-neubrutalism .d-title { text-transform: uppercase; letter-spacing: -0.01em; }
+.skin-neubrutalism .d-label { color: #000000; }
+.skin-neubrutalism .d-avatar { border: 3px solid #000000; background: #ffd23f; color: #000000; }
+.skin-neubrutalism .d-btn { border: 3px solid #000000; font-weight: 700; }
+.skin-neubrutalism .d-btn:hover { filter: none; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #000000; }
+.skin-neubrutalism .d-btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 #000000; }
+.skin-neubrutalism .d-btn--ghost { background: #7ae2ff; box-shadow: 4px 4px 0 #000000; }
+.skin-neubrutalism .d-input { box-shadow: 4px 4px 0 #000000; background: #ffffff; }
+.skin-neubrutalism .d-input:focus-visible { outline: none; background: #fffbe6; }
+.skin-neubrutalism .d-progress { height: 18px; border: 3px solid #000000; border-radius: 4px; }
+.skin-neubrutalism .d-progress > span { background: #ffd23f; border-right: 3px solid #000000; border-radius: 0; }
+.skin-neubrutalism .d-switch { border: 3px solid #000000; background: #ffffff; }
+.skin-neubrutalism .d-switch::after { top: 1px; left: 1px; width: 16px; height: 16px; border: 2px solid #000000; box-shadow: none; }
+.skin-neubrutalism .d-toggle input:checked + .d-switch { background: #ff5c8a; }
+.skin-neubrutalism .d-badge { border: 2px solid #000000; border-radius: 4px; background: #ffd23f; }
+.skin-neubrutalism .d-badge:nth-child(2) { background: #ffffff; }

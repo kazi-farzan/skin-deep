@@ -1,0 +1,38 @@
+/* Japandi / Soft Minimal: warm neutrals, whitespace, hairlines. */
+.skin-japandi {
+  --bg: #f4f0e8;
+  --surface: #fbf9f4;
+  --text: #2e2b26;
+  --muted: #5f584e;
+  --accent: #5c6b4e;
+  --accent-text: #fbf9f4;
+  --border: 1px solid #e3ddd1;
+  --radius: 6px;
+  --shadow: none;
+  --btn-radius: 4px;
+  --track: #e8e2d6;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+.skin-japandi .d-logo { font-weight: 400; font-size: 22px; letter-spacing: 0.02em; }
+.skin-japandi .d-nav { font-size: 13px; letter-spacing: 0.04em; margin-bottom: 30px; }
+.skin-japandi .d-grid { gap: 28px; }
+.skin-japandi .d-card { padding: 28px; gap: 14px; }
+.skin-japandi .d-card--c { background: #ece6da; border-color: #ece6da; }
+.skin-japandi .d-card--d { background: #2e2b26; border-color: #2e2b26; color: #f4f0e8; }
+.skin-japandi .d-card--d .d-text { color: #cfc7b9; }
+.skin-japandi .d-card--d .d-btn { background: #f4f0e8; color: #2e2b26; }
+.skin-japandi .d-title { font-weight: 400; font-size: 22px; letter-spacing: -0.01em; }
+.skin-japandi .d-label { font-size: 11px; font-weight: 500; letter-spacing: 0.18em; }
+.skin-japandi .d-big { font-weight: 300; font-size: 44px; }
+.skin-japandi .d-avatar { background: #c8b6a0; color: #2e2b26; font-weight: 400; }
+.skin-japandi .d-btn { font-weight: 500; letter-spacing: 0.04em; padding: 11px 20px; }
+.skin-japandi .d-btn:hover { filter: none; background: #4a5740; }
+.skin-japandi .d-btn--ghost { border: 1px solid #2e2b26; }
+.skin-japandi .d-btn--ghost:hover { background: #ece6da; }
+.skin-japandi .d-input { background: transparent; }
+.skin-japandi .d-progress { height: 2px; border-radius: 0; }
+.skin-japandi .d-progress > span { border-radius: 0; }
+.skin-japandi .d-switch { width: 38px; height: 20px; }
+.skin-japandi .d-switch::after { width: 14px; height: 14px; box-shadow: none; }
+.skin-japandi .d-badge { background: transparent; border: 1px solid #d8d0c2; border-radius: 4px; font-weight: 400; color: #2e2b26; }

@@ -1,0 +1,59 @@
+/* Memphis: confetti geometry, squiggles, clashing color, dot grid. */
+.skin-memphis {
+  --bg: #fff8ef;
+  --surface: #ffffff;
+  --text: #1b1b1b;
+  --muted: #444444;
+  --accent: #845ec2;
+  --accent-text: #ffffff;
+  --border: 3px solid #1b1b1b;
+  --radius: 0;
+  --shadow: 8px 8px 0 #00c2a8;
+  --btn-radius: 999px;
+  --track: #fff8ef;
+  --font-display: "Rubik", system-ui, sans-serif;
+  --font-body: "Rubik", system-ui, sans-serif;
+  background-color: #fff8ef;
+  background-image: radial-gradient(#1b1b1b 1.4px, transparent 1.6px);
+  background-size: 22px 22px;
+}
+.skin-memphis .d-deco { display: block; }
+.skin-memphis .d-deco i:nth-child(1) {
+  width: 46px; height: 40px; top: 10px; left: 30%; background: #ffc75f;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%); transform: rotate(14deg);
+}
+.skin-memphis .d-deco i:nth-child(2) {
+  width: 54px; height: 54px; bottom: 26px; left: 44%; border-radius: 50%;
+  background: #ff6f91; border: 3px solid #1b1b1b;
+}
+.skin-memphis .d-deco i:nth-child(3) {
+  width: 140px; height: 24px; top: 14px; left: 42%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='24'%3E%3Cpath d='M0 18 L14 6 L28 18 L42 6 L56 18 L70 6 L84 18 L98 6 L112 18 L126 6 L140 18' fill='none' stroke='%23845ec2' stroke-width='4'/%3E%3C/svg%3E");
+}
+.skin-memphis .d-logo { font-weight: 800; font-size: 22px; transform: rotate(-3deg); }
+.skin-memphis .d-logo::first-letter { color: #ff6f91; }
+.skin-memphis .d-nav { color: #1b1b1b; font-weight: 500; }
+.skin-memphis .d-card--b { box-shadow: 8px 8px 0 #ff6f91; }
+.skin-memphis .d-card--c { background: #ffc75f; box-shadow: 8px 8px 0 #845ec2; }
+.skin-memphis .d-card--d { background: #00c2a8; box-shadow: 8px 8px 0 #1b1b1b; }
+.skin-memphis .d-card--c .d-text,
+.skin-memphis .d-card--d .d-text { color: #1b1b1b; }
+.skin-memphis .d-title {
+  font-weight: 800;
+  text-decoration: underline wavy #ff6f91;
+  text-decoration-thickness: 2px; text-underline-offset: 6px;
+  padding-bottom: 8px;
+}
+.skin-memphis .d-big { font-weight: 800; font-size: 40px; }
+.skin-memphis .d-avatar { border: 3px solid #1b1b1b; background: #00c2a8; color: #1b1b1b; border-radius: 0; transform: rotate(45deg); }
+.skin-memphis .d-btn { border: 3px solid #1b1b1b; font-weight: 800; }
+.skin-memphis .d-btn:hover { filter: none; transform: rotate(-3deg) scale(1.04); }
+.skin-memphis .d-btn--ghost { background: #ffc75f; color: #1b1b1b; }
+.skin-memphis .d-input { border-radius: 0; }
+.skin-memphis .d-progress { height: 18px; border: 3px solid #1b1b1b; border-radius: 0; }
+.skin-memphis .d-progress > span { border-radius: 0; background: repeating-linear-gradient(45deg, #ff6f91 0 6px, #ffffff 6px 12px); }
+.skin-memphis .d-switch { border: 3px solid #1b1b1b; }
+.skin-memphis .d-switch::after { top: 1px; left: 1px; width: 16px; height: 16px; background: #ffc75f; box-shadow: none; }
+.skin-memphis .d-badge { border: 2px solid #1b1b1b; border-radius: 0; background: #00c2a8; transform: rotate(-4deg); }
+.skin-memphis .d-badge:nth-child(2) { background: #ff6f91; transform: rotate(3deg); }
+.skin-memphis .d-badge:nth-child(3) { background: #ffc75f; border-radius: 999px; }
