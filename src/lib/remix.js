@@ -160,9 +160,43 @@ export function fromSkin(id) {
 
 // ── share links ──────────────────────────────────────────
 export const encode = (s) => btoa(JSON.stringify(s));
+
+// Share links come from the URL, so treat them as untrusted: every value ends up
+// interpolated into a <style> tag. Accept only known keys with valid values;
+// anything else falls back to the default.
+const num = (min, max) => (v) => (typeof v === 'number' && Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : undefined);
+const SCHEMA = {
+  bg: isHex, surface: isHex, text: isHex, accent: isHex, borderColor: isHex,
+  // Ranges match the sliders on the Remix page.
+  radius: num(0, 40), borderWidth: num(0, 4), shadowSize: num(1, 20), blur: num(0, 30),
+  surfaceOpacity: num(5, 100), headingWeight: num(300, 900), tracking: num(-0.06, 0.2),
+  pill: 'boolean', gradientBg: 'boolean', uppercase: 'boolean',
+  shadow: SHADOWS.map((x) => x.id),
+  display: FONTS, body: FONTS,
+};
+export function sanitize(raw) {
+  const out = { ...DEFAULTS };
+  if (!raw || typeof raw !== 'object') return out;
+  for (const [key, rule] of Object.entries(SCHEMA)) {
+    const v = raw[key];
+    if (rule === 'boolean') {
+      if (typeof v === 'boolean') out[key] = v;
+    } else if (Array.isArray(rule)) {
+      if (rule.includes(v)) out[key] = v;
+    } else if (rule === isHex) {
+      if (isHex(v)) out[key] = '#' + norm(v).toLowerCase();
+    } else {
+      const n = rule(v);
+      if (n !== undefined) out[key] = n;
+    }
+  }
+  return out;
+}
+
 export function decode(str) {
+  if (!str || str.length > 2000) return null;
   try {
-    return { ...DEFAULTS, ...JSON.parse(atob(str)) };
+    return sanitize(JSON.parse(atob(str)));
   } catch {
     return null;
   }
