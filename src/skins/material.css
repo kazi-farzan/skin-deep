@@ -20,7 +20,7 @@
   background: #6200ee; color: rgba(255, 255, 255, 0.78);
   box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.2), 0 4px 5px 0 rgba(0, 0, 0, 0.14);
 }
-.skin-material .d-nav a:hover { color: #ffffff; }
+.skin-material .d-nav .d-link:hover { color: #ffffff; }
 .skin-material .d-logo { color: #ffffff; font-weight: 500; }
 .skin-material .d-title { font-weight: 500; letter-spacing: 0.01em; }
 .skin-material .d-big { font-weight: 400; }

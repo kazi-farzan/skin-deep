@@ -19,7 +19,7 @@
 }
 .skin-windows-95 .d-nav { color: #ffffff; font-size: 13px; }
 .skin-windows-95 .d-logo { color: #ffffff; font-size: 16px; }
-.skin-windows-95 .d-nav a:hover { color: #ffff00; }
+.skin-windows-95 .d-nav .d-link:hover { color: #ffff00; }
 .skin-windows-95 .d-card { padding: 38px 16px 16px; }
 .skin-windows-95 .d-card::before {
   content: "Focus.exe"; position: absolute; top: 3px; left: 3px; right: 3px; height: 22px;

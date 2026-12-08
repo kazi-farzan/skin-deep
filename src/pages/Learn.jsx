@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { TRACKS } from '../data/learning.js';
 import { getStyle, styleIndex } from '../data/styles.js';
 import MiniPreview from '../components/MiniPreview.jsx';
+import { AREAS, FUNDAMENTALS } from '../data/system.js';
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -19,12 +20,41 @@ export default function Learn() {
             cultural reference.
           </p>
           <p className="muted">
-            For each style: look at the specimen, read the case-study notes, check the contrast
-            results, then rebuild the look in <Link to="/remix">Remix</Link> without peeking at the
+            For each style: look at the specimen, read the case-study notes and the design-system
+            breakdown, check the contrast results, then rebuild the look in <Link to="/remix">Remix</Link> without peeking at the
             CSS. Then compare it with its rival (for example, Skeuomorphism vs Flat).
           </p>
         </div>
       </header>
+
+      <section className="fundamentals" aria-labelledby="fundamentals-title">
+        <div className="track__head">
+          <h2 className="track__title" id="fundamentals-title">The four fundamentals</h2>
+          <p className="muted">
+            Every style page breaks its look down into sizing, spacing, structure and color, with
+            measured values and the reasoning behind them. These styles teach each one most
+            clearly, so start with them.
+          </p>
+        </div>
+        <ul className="fundamentals__grid">
+          {AREAS.map(({ id, label, blurb }) => (
+            <li key={id}>
+              <h3>{label}</h3>
+              <p className="muted small">{blurb}</p>
+              <ul>
+                {FUNDAMENTALS[id].map((sid) => {
+                  const s = getStyle(sid);
+                  return s ? (
+                    <li key={sid}>
+                      <Link to={`/styles/${sid}#system-${id}`}>{s.name}</Link>
+                    </li>
+                  ) : null;
+                })}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {TRACKS.map((track) => (
         <div key={track.id} className="track">

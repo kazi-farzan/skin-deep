@@ -1,5 +1,6 @@
 import { LEARNING } from './learning.js';
 import { DECISIONS } from './decisions.js';
+import { SYSTEM } from './system.js';
 
 // Content for every style in the guide.
 // Visuals live in src/skins/<id>.css: the file name must match the id here.
@@ -414,11 +415,12 @@ const BASE = [
   },
 ];
 
-// Enrich each style with its learning level and case-study notes.
+// Enrich each style with its learning level, case-study notes and design-system breakdown.
 export const STYLES = BASE.map((s) => ({
   ...s,
   ...(LEARNING[s.id] || { level: 'intermediate', teaches: '' }),
   decisions: DECISIONS[s.id] || null,
+  system: SYSTEM[s.id] || null,
 }));
 
 export const getStyle = (id) => STYLES.find((s) => s.id === id);

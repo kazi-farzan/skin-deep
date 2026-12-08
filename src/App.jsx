@@ -9,11 +9,22 @@ import Learn from './pages/Learn.jsx';
 import Remix from './pages/Remix.jsx';
 import NotFound from './pages/NotFound.jsx';
 
+/** Scroll to the top on navigation, or to the #hash target when there is one. */
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    let target = null;
+    if (hash.length > 1) {
+      // getElementById, not querySelector: the hash is user input, not a selector.
+      try {
+        target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      } catch {
+        target = null;
+      }
+    }
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash]);
   return null;
 }
 

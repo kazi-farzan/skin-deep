@@ -66,10 +66,14 @@ That's all: it appears in the index, gets its own page and shows up in Compare.
 
 ## Deploy
 
-- **Vercel**: import the repo; `vercel.json` already rewrites routes to `index.html`.
-- **Netlify**: build `npm run build`, publish `dist`; `public/_redirects` handles routing.
-- **GitHub Pages**: switch `BrowserRouter` to `HashRouter` in `src/main.jsx` and set `base` in
-  `vite.config.js`.
+`npm run build` prerenders every route to static HTML (`scripts/prerender.js`), each with its own
+title, description, canonical URL and social-preview tags from `src/lib/seo.js`. It also writes
+`404.html` and `sitemap.xml`. New styles are picked up automatically. If the domain changes, update
+`SITE_URL` in `src/lib/seo.js` and the sitemap line in `public/robots.txt`.
+
+- **Vercel**: import the repo. `vercel.json` serves `about.html` at `/about` (`cleanUrls`), and
+  unknown URLs get `404.html` with a real 404 status.
+- **Netlify**: build `npm run build`, publish `dist`. Pretty URLs and `404.html` work by default.
 
 ## Ideas for v2
 

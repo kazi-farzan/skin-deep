@@ -2,6 +2,51 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { STYLES, getStyle, categoryLabel } from '../data/styles.js';
 import { skinCss, extractColors, extractFonts, extractToken } from '../lib/skins.js';
 import DemoKit from '../components/DemoKit.jsx';
+import { SystemValues, RoleSwatches } from '../components/DesignSystem.jsx';
+import { AREAS } from '../data/system.js';
+import { paletteRoles } from '../lib/palette.js';
+
+function SystemCell({ style, area }) {
+  const sys = style.system?.[area];
+  if (!sys) return <span className="muted">—</span>;
+  if (area === 'color') return <RoleSwatches roles={paletteRoles(skinCss[style.id] || '')} compact />;
+  return <SystemValues values={sys.values} />;
+}
+
+function SystemTable({ a, b }) {
+  return (
+    <section className="compare__system" aria-labelledby="compare-system">
+      <h2 className="section-title" id="compare-system">Design system, side by side</h2>
+      <p className="muted">
+        Sizing, spacing, structure and color, measured from each skin. Open either style for the
+        reasoning behind every value.
+      </p>
+      <div className="table-wrap">
+        <table className="decisions__table">
+          <thead>
+            <tr>
+              <th scope="col">Area</th>
+              <th scope="col">{a.name}</th>
+              <th scope="col">{b.name}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {AREAS.map(({ id, label, blurb }) => (
+              <tr key={id}>
+                <th scope="row">
+                  {label}
+                  <span className="muted small compare__blurb">{blurb}</span>
+                </th>
+                <td><SystemCell style={a} area={id} /></td>
+                <td><SystemCell style={b} area={id} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
 
 function Picker({ label, value, onChange }) {
   return (
@@ -84,6 +129,8 @@ export default function Compare() {
         <Side style={a} />
         <Side style={b} />
       </div>
+
+      <SystemTable a={a} b={b} />
     </section>
   );
 }

@@ -87,7 +87,9 @@ export default function Remix() {
 
   return (
     <section className="remix">
-      <style>{css}</style>
+      {/* Raw text, not {css}: the server renderer would HTML-escape the quotes in
+          font names. Every value is validated by sanitize(); "<" is escaped anyway. */}
+      <style dangerouslySetInnerHTML={{ __html: css.replace(/</g, '\\3C ') }} />
       <header className="remix__head">
         <p className="eyebrow">Remix mode</p>
         <h1 className="page-title">Build <em>your own</em> style</h1>

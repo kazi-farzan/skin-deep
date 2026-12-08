@@ -1,7 +1,10 @@
 import { NavLink, Link, Outlet } from 'react-router-dom';
 import { STYLES } from '../data/styles.js';
+import { useSeo } from '../lib/useSeo.js';
+import { AUTHOR, HIRE_URL } from '../data/author.js';
 
 export default function Layout() {
+  useSeo();
   return (
     <div className="site">
       <a className="skip" href="#main">Skip to content</a>
@@ -27,9 +30,18 @@ export default function Layout() {
         <p className="colophon__big">
           {STYLES.length} styles. One interface. <em>Pure CSS.</em>
         </p>
-        <p className="mono">
-          Designed &amp; built by Farzan Kazi · React + Vite ·{' '}
-          <a href="https://github.com/kazi-farzan/skin-deep/">Source on GitHub</a>
+        <div className="maker-line">
+          <img className="avatar" src={AUTHOR.avatar} alt="" width="48" height="48" loading="lazy" />
+          <p>
+            Made by <Link to="/about#maker">{AUTHOR.name}</Link>, who also builds sites like
+            this for clients. <a href={HIRE_URL} rel="noopener" target="_blank">Work with me →</a>
+          </p>
+        </div>
+        <p className="mono colophon__links">
+          <a href={AUTHOR.portfolio}>Portfolio</a> ·{' '}
+          <a href={AUTHOR.github}>GitHub</a> ·{' '}
+          <a href={AUTHOR.linkedin}>LinkedIn</a> ·{' '}
+          <a href={AUTHOR.repo}>Source</a> · React + Vite
         </p>
       </footer>
     </div>

@@ -21,7 +21,7 @@
 }
 .skin-hand-drawn .d-logo { font-size: 30px; }
 .skin-hand-drawn .d-nav { font-size: 17px; color: #2b2b2b; }
-.skin-hand-drawn .d-nav a { text-decoration: underline wavy rgba(43, 43, 43, 0.3); text-underline-offset: 4px; }
+.skin-hand-drawn .d-nav .d-link { text-decoration: underline wavy rgba(43, 43, 43, 0.3); text-underline-offset: 4px; }
 .skin-hand-drawn .d-card--a { transform: rotate(-0.6deg); }
 .skin-hand-drawn .d-card--b { transform: rotate(0.5deg); }
 .skin-hand-drawn .d-card--d { transform: rotate(-0.3deg); }

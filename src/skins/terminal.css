@@ -23,7 +23,7 @@
 .skin-terminal .d-logo::before { content: "~/"; color: #22b24a; }
 .skin-terminal .d-logo::after { content: "_"; animation: term-blink 1s steps(1) infinite; }
 @keyframes term-blink { 50% { opacity: 0; } }
-.skin-terminal .d-nav a::before { content: "./"; color: #22b24a; }
+.skin-terminal .d-nav .d-link::before { content: "./"; color: #22b24a; }
 .skin-terminal .d-card::before {
   content: "┌─ process"; position: absolute; top: -10px; left: 12px;
   padding: 0 6px; font-size: 11px; background: #0a0f0a; color: #22b24a;

@@ -7,6 +7,7 @@ import CodeBlock from '../components/CodeBlock.jsx';
 import Tokens from '../components/Tokens.jsx';
 import ContrastReport from '../components/ContrastReport.jsx';
 import DesignDecisions from '../components/DesignDecisions.jsx';
+import DesignSystem from '../components/DesignSystem.jsx';
 import NotFound from './NotFound.jsx';
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -50,6 +51,7 @@ export default function StylePage() {
         <a href="#contrast">Contrast</a>
         <a href="#context">Context</a>
         <a href="#decisions">Case-study notes</a>
+        <a href="#system">Design system</a>
         <a href="#tokens">Tokens</a>
         <a href="#css">CSS</a>
       </nav>
@@ -101,7 +103,12 @@ export default function StylePage() {
 
       <section id="decisions" className="entry__section">
         <h2 className="section-title">Design decisions · case-study notes</h2>
-        <DesignDecisions style={style} contrast={contrast} />
+        <DesignDecisions style={style} contrast={contrast} css={css} />
+      </section>
+
+      <section id="system" className="entry__section" aria-labelledby="system-heading">
+        <h2 className="section-title" id="system-heading">Design system · sizing, spacing, structure &amp; color</h2>
+        <DesignSystem style={style} css={css} />
       </section>
 
       <section id="tokens" className="entry__tokens">

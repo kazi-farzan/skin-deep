@@ -24,9 +24,14 @@ export default function DemoKit({ styleId, interactive = true }) {
 
       <nav className="d-nav">
         <span className="d-logo">Orbit</span>
-        <a href="#" onClick={(e) => e.preventDefault()}>Dashboard</a>
-        <a href="#" onClick={(e) => e.preventDefault()}>Projects</a>
-        <a href="#" onClick={(e) => e.preventDefault()}>Settings</a>
+        {['Dashboard', 'Projects', 'Settings'].map((label) =>
+          // Previews sit inside a card link, and a link inside a link is invalid HTML.
+          interactive ? (
+            <a key={label} className="d-link" href="#" onClick={(e) => e.preventDefault()}>{label}</a>
+          ) : (
+            <span key={label} className="d-link">{label}</span>
+          )
+        )}
       </nav>
 
       <div className="d-grid">

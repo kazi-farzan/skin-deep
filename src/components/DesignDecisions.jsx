@@ -1,9 +1,12 @@
 import { useState } from 'react';
 import { categoryLabel } from '../data/styles.js';
 import { summarize } from '../lib/contrast.js';
+import { systemMarkdown } from './DesignSystem.jsx';
+import { AUTHOR } from '../data/author.js';
+import { SITE_URL } from '../lib/seo.js';
 
 /** Builds Markdown notes a student can paste straight into a case study. */
-export function toMarkdown(style, contrast = []) {
+export function toMarkdown(style, contrast = [], css = '') {
   const d = style.decisions;
   const lines = [
     `# ${style.name}: case-study notes`,
@@ -33,6 +36,7 @@ export function toMarkdown(style, contrast = []) {
     lines.push('', `**Contrast check:** ${pass}/${total} text elements pass WCAG AA.`);
     failing.forEach((f) => lines.push(`- ${f.label}: ${f.ratio.toFixed(2)}:1 (${f.fg} on ${f.bg})`));
   }
+  lines.push('', ...systemMarkdown(style, css));
   lines.push(
     '',
     '## Takeaway',
@@ -41,19 +45,22 @@ export function toMarkdown(style, contrast = []) {
     '## My notes',
     '- What would I change for my own product?',
     '- Which decision would I keep, and which would I drop?',
+    '',
+    '---',
+    `*Notes from [Stylebook](${SITE_URL}/styles/${style.id}) by [${AUTHOR.name}](${AUTHOR.portfolio}).*`,
     ''
   );
   return lines.join('\n');
 }
 
-export default function DesignDecisions({ style, contrast }) {
+export default function DesignDecisions({ style, contrast, css }) {
   const [copied, setCopied] = useState(false);
   const d = style.decisions;
   if (!d) return null;
 
   const copy = async () => {
     try {
-      await navigator.clipboard.writeText(toMarkdown(style, contrast));
+      await navigator.clipboard.writeText(toMarkdown(style, contrast, css));
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
     } catch {
@@ -62,7 +69,7 @@ export default function DesignDecisions({ style, contrast }) {
   };
 
   const download = () => {
-    const blob = new Blob([toMarkdown(style, contrast)], { type: 'text/markdown' });
+    const blob = new Blob([toMarkdown(style, contrast, css)], { type: 'text/markdown' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
@@ -119,7 +126,7 @@ export default function DesignDecisions({ style, contrast }) {
         <button type="button" className="btn btn--ghost" onClick={download}>
           Download .md
         </button>
-        <span className="muted small">Includes this page&apos;s live contrast results.</span>
+        <span className="muted small">Includes the design-system breakdown and this page&apos;s live contrast results.</span>
       </div>
     </div>
   );

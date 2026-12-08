@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { STYLES, CATEGORIES, categoryLabel } from '../data/styles.js';
 import { LEVELS } from '../data/learning.js';
 import MiniPreview from '../components/MiniPreview.jsx';
+import { AUTHOR, HIRE_URL } from '../data/author.js';
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -105,6 +106,20 @@ export default function Home() {
           </ol>
         )}
       </section>
+
+      <aside className="maker-card" aria-label="About the maker">
+        <img className="avatar avatar--lg" src={AUTHOR.avatar} alt="" width="96" height="96" loading="lazy" />
+        <div>
+          <p className="eyebrow">Built by {AUTHOR.name}</p>
+          <p className="maker-card__text">
+            Like what you see? I make sites like this for clients, in whatever style suits you.
+          </p>
+        </div>
+        <div className="maker-card__actions">
+          <a className="btn" href={HIRE_URL} rel="noopener" target="_blank">Work with me →</a>
+          <Link className="btn btn--ghost" to="/about#maker">About me</Link>
+        </div>
+      </aside>
     </>
   );
 }

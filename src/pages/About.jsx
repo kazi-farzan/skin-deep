@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { AUTHOR, HIRE_URL } from '../data/author.js';
 
 export default function About() {
   return (
@@ -37,6 +38,39 @@ export default function About() {
           <div><dt className="eyebrow">Remix</dt><dd>Tokens → generated CSS injected into a &lt;style&gt; tag; state lives in the URL so remixes are shareable</dd></div>
           <div><dt className="eyebrow">Type</dt><dd>Fraunces, Inter, JetBrains Mono (site) and 17 specimen families via Google Fonts</dd></div>
         </dl>
+      </div>
+
+      <div className="maker" id="maker">
+        <img
+          className="maker__photo"
+          src={AUTHOR.photo}
+          alt="Farzan Kazi playing an acoustic guitar in warm evening light"
+          width="640"
+          height="800"
+          loading="lazy"
+        />
+        <div className="maker__body">
+          <p className="eyebrow">Who made this</p>
+          <h2 className="maker__title">Hi, I’m <em>Farzan</em>.</h2>
+          <div className="prose">
+            <p>
+              I built Stylebook to finally understand why a style looks the way it does. It
+              turned into the reference I keep open whenever a project needs a look, and I hope
+              it earns a spot in your bookmarks too.
+            </p>
+            <p>
+              I also design and build for clients. If your site deserves a new outfit, let’s talk.
+            </p>
+          </div>
+          <ul className="traits" aria-label="Freelance services">
+            {AUTHOR.services.map((s) => <li key={s}>{s}</li>)}
+          </ul>
+          <div className="hero__actions">
+            <a className="btn" href={HIRE_URL} rel="noopener" target="_blank">Work with me →</a>
+            <a className="btn btn--ghost" href={AUTHOR.portfolio}>See my portfolio</a>
+            <a className="btn btn--ghost" href={AUTHOR.github}>GitHub</a>
+          </div>
+        </div>
       </div>
     </section>
   );

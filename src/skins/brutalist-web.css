@@ -17,8 +17,8 @@
 }
 .skin-brutalist-web .d-logo { font-size: 34px; font-weight: 700; }
 .skin-brutalist-web .d-nav { font-size: 16px; }
-.skin-brutalist-web .d-nav a { color: #0000ee; text-decoration: underline; }
-.skin-brutalist-web .d-nav a:last-child { color: #551a8b; }
+.skin-brutalist-web .d-nav .d-link { color: #0000ee; text-decoration: underline; }
+.skin-brutalist-web .d-nav .d-link:last-child { color: #551a8b; }
 .skin-brutalist-web .d-grid { gap: 0; }
 .skin-brutalist-web .d-card { margin: 0 -1px -1px 0; }
 .skin-brutalist-web .d-title { font-size: 22px; text-decoration: underline; }
