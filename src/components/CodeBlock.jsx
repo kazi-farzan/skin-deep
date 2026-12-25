@@ -21,7 +21,8 @@ export default function CodeBlock({ code, filename }) {
           {copied ? 'Copied ✓' : 'Copy CSS'}
         </button>
       </figcaption>
-      <pre className="code__body">
+      {/* Focusable, so keyboard users can scroll the code. */}
+      <pre className="code__body" tabIndex={0} role="region" aria-label={`${filename} code`}>
         <code>{code.trim()}</code>
       </pre>
     </figure>
